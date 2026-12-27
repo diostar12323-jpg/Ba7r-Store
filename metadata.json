@@ -1,0 +1,6 @@
+{
+  "name": "BA7R — سوق حسابات ديسكورد",
+  "description": "منصة عربية باللون الأزرق لبيع وشراء حسابات ديسكورد واليوزرات النادرة والشارات القديمة مع إدارة الإعلانات وطلبات الشراء الآمنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
